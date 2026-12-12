@@ -114,3 +114,8 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 [![Dependency Review](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/ats-resume-generator-dio/dependency-review.yml?branch=main&label=Dependency%20Review)](https://github.com/Rafael-TOZATO/ats-resume-generator-dio/actions/workflows/dependency-review.yml)
 
 
+
+
+## AI Agent Skill
+
+The repository also includes the portable **Resume ATS Score Checker** skill. See [`SKILL.md`](SKILL.md) for the root skill definition and [`skills/ats-resume-score-checker/`](skills/ats-resume-score-checker/) for its package documentation, scoring rubric, and local keyword utility.
